@@ -129,7 +129,7 @@ export const typography = {
 
   label: {
     primary: {
-      fontSize: 16, fontFamily: 'Rubik', fontWeight: 'SemiBold',
+      fontSize: 16, fontFamily: 'Rubik', fontWeight: 600, // semiBold
       lineHeight: 20, letterSpacing: 0, textDecoration: 'none',
     },
     secondary: {

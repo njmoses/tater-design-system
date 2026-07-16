@@ -11,8 +11,8 @@ export const brand = {
   },
 
   grey: {
-    100: '#FDFDFD',
-    150: '#F1F1F1',
+    100: '#F1F1F1',
+    150: '#EBEBEB',
     200: '#C9C9CB',
     300: '#ADADB2',
     400: '#929298',

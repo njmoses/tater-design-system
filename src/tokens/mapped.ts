@@ -10,7 +10,7 @@ import { alias } from './alias';
 
 const light = {
   base:    alias.neutral[100],
-  default: alias.neutral[200],
+  default: alias.neutral[150],
 
   surface: {
     primary: {
