@@ -143,7 +143,7 @@ const light = {
   border: {
     base:    alias.neutral[100],
     onColor: alias.foundations.white,
-    default: { default: alias.neutral[300] },
+    default: { default: alias.neutral[200] },
     primary: {
       default:      alias.primary[500],
       defaultHover: alias.primary[600],
