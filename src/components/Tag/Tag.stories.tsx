@@ -10,6 +10,10 @@ const meta: Meta<typeof Tag> = {
       control: 'inline-radio',
       options: ['neutral', 'information', 'success', 'warning', 'error', 'disabled'],
     },
+    size: {
+      control: 'inline-radio',
+      options: ['default', 'small'],
+    },
     theme: {
       control: 'inline-radio',
       options: ['light', 'dark'],
@@ -75,6 +79,36 @@ export const DisabledWithIcon: Story = {
   args: { variant: 'disabled', leadingIcon: Info },
 };
 
+// ── Small size ────────────────────────────────────────────────────────────────
+
+export const NeutralSmall: Story = {
+  args: { variant: 'neutral', size: 'small' },
+};
+
+export const InformationSmall: Story = {
+  args: { variant: 'information', size: 'small' },
+};
+
+export const SuccessSmall: Story = {
+  args: { variant: 'success', size: 'small' },
+};
+
+export const WarningSmall: Story = {
+  args: { variant: 'warning', size: 'small' },
+};
+
+export const ErrorSmall: Story = {
+  args: { variant: 'error', size: 'small' },
+};
+
+export const DisabledSmall: Story = {
+  args: { variant: 'disabled', size: 'small' },
+};
+
+export const SmallWithIcon: Story = {
+  args: { variant: 'information', size: 'small', leadingIcon: Info },
+};
+
 // ── All variants side by side ────────────────────────────────────────────────
 
 export const AllVariants: Story = {
@@ -91,6 +125,26 @@ export const AllVariants: Story = {
         {(['neutral', 'information', 'success', 'warning', 'error', 'disabled'] as const).map(
           (variant) => (
             <Tag key={variant} label={variant} variant={variant} leadingIcon={Info} />
+          ),
+        )}
+      </div>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+        {(['neutral', 'information', 'success', 'warning', 'error', 'disabled'] as const).map(
+          (variant) => (
+            <Tag key={variant} label={variant} variant={variant} size="small" />
+          ),
+        )}
+      </div>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+        {(['neutral', 'information', 'success', 'warning', 'error', 'disabled'] as const).map(
+          (variant) => (
+            <Tag
+              key={variant}
+              label={variant}
+              variant={variant}
+              size="small"
+              leadingIcon={Info}
+            />
           ),
         )}
       </div>

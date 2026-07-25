@@ -6,11 +6,16 @@ export interface TagProps {
   label: string;
   /** Colour variant conveying semantic meaning */
   variant?: 'neutral' | 'information' | 'success' | 'warning' | 'error' | 'disabled';
+  /** Size of the tag — small uses the bodySm text token and a 20x20px icon */
+  size?: 'default' | 'small';
   /** Optional leading icon component from react-coolicons */
   leadingIcon?: React.ComponentType<{ width?: number; height?: number; color?: string }>;
   /** Visual theme */
   theme?: Theme;
 }
+
+const ICON_SIZE = { default: 24, small: 20 } as const;
+const LABEL_TYPOGRAPHY = { default: typography.body.md, small: typography.body.sm } as const;
 
 type VariantTokens = {
   backgroundColor: string;
@@ -72,11 +77,14 @@ function useVariantTokens(
 export function Tag({
   label,
   variant = 'neutral',
+  size = 'default',
   leadingIcon: LeadingIcon,
   theme = 'light',
 }: TagProps) {
   const t = useTokens(theme);
   const { backgroundColor, borderColor, textColor, iconColor } = useVariantTokens(variant, t);
+  const iconSize = ICON_SIZE[size];
+  const labelTypography = LABEL_TYPOGRAPHY[size];
 
   return (
     <div
@@ -95,16 +103,16 @@ export function Tag({
       }}
     >
       {LeadingIcon && (
-        <LeadingIcon width={24} height={24} color={iconColor} />
+        <LeadingIcon width={iconSize} height={iconSize} color={iconColor} />
       )}
 
       <span
         style={{
-          fontFamily: typography.body.md.fontFamily,
-          fontSize: `${typography.body.md.fontSize}px`,
-          fontWeight: typography.body.md.fontWeight,
-          lineHeight: `${typography.body.md.lineHeight}px`,
-          letterSpacing: typography.body.md.letterSpacing,
+          fontFamily: labelTypography.fontFamily,
+          fontSize: `${labelTypography.fontSize}px`,
+          fontWeight: labelTypography.fontWeight,
+          lineHeight: `${labelTypography.lineHeight}px`,
+          letterSpacing: labelTypography.letterSpacing,
           color: textColor,
           whiteSpace: 'nowrap',
         }}
