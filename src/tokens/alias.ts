@@ -12,17 +12,17 @@ export const alias = {
   // --- SEMANTIC COLORS ---
 
   primary: {
-    100: brand.purple[100],
-    150: brand.purple[150],
-    200: brand.purple[200],
-    300: brand.purple[300],
-    400: brand.purple[400],
-    500: brand.purple[500],
-    600: brand.purple[600],
-    700: brand.purple[700],
-    800: brand.purple[800],
-    900: brand.purple[900],
-    950: brand.purple[950],
+    100: brand.primary[100],
+    150: brand.primary[150],
+    200: brand.primary[200],
+    300: brand.primary[300],
+    400: brand.primary[400],
+    500: brand.primary[500],
+    600: brand.primary[600],
+    700: brand.primary[700],
+    800: brand.primary[800],
+    900: brand.primary[900],
+    950: brand.primary[950],
   },
 
   error: {

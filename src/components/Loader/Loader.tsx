@@ -3,7 +3,7 @@ import { alias } from '@/tokens';
 import type { Theme } from '@/tokens';
 
 export interface LoaderProps {
-  /** Visual style — primary uses brand purple, secondary uses neutral grey */
+  /** Visual style — primary uses brand primary, secondary uses neutral grey */
   type?: 'primary' | 'secondary';
   /** Overall diameter of the loader */
   size?: 'xSmall' | 'small' | 'medium' | 'large';
