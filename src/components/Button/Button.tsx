@@ -1,4 +1,4 @@
-import { useState, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTokens, typography } from '@/tokens';
 import type { Theme } from '@/tokens';
 
@@ -97,6 +97,12 @@ export function Button({
   const t = useTokens(theme);
   const [interactionStatus, setInteractionStatus] = useState<ButtonState>(state);
   const isFocusedRef = useRef(false);
+
+  useEffect(() => {
+    if (!isFocusedRef.current) {
+      setInteractionStatus(state);
+    }
+  }, [state]);
 
   const isDisabled = state === 'disabled';
   const styles = getButtonStyles(t, type, interactionStatus);
