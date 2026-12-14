@@ -1,5 +1,7 @@
+@import 'geist/dist/css/sans.css';
+
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: Geist, ui-sans-serif, system-ui, sans-serif;
   line-height: 1.5;
   font-weight: 400;
 

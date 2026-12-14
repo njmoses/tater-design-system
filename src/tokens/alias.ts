@@ -105,7 +105,7 @@ export const alias = {
   // --- TYPOGRAPHY ---
 
   font: {
-    primary: brand.fonts.rubik.family, // 'Rubik'
+    primary: brand.fonts.geist.family, // 'Geist'
   },
 
   // --- SPACING SCALE ---

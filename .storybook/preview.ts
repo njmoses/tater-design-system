@@ -1,4 +1,5 @@
 import type { Preview } from '@storybook/react-vite'
+import 'geist/dist/css/sans.css'
 
 const preview: Preview = {
   parameters: {

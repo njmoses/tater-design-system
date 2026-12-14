@@ -30,7 +30,7 @@ function PlaceholderCard({ label }: { label: string }) {
         alignItems: 'center',
         justifyContent: 'center',
         fontSize: '16px',
-        fontFamily: 'Rubik, sans-serif',
+        fontFamily: 'Geist, sans-serif',
         color: '#555',
         userSelect: 'none',
       }}

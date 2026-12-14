@@ -95,7 +95,7 @@ export const brand = {
   },
 
   fonts: {
-    rubik: {
+    geist: {
       family: 'Geist',
       weights: {
         light: 'Light',       // 300

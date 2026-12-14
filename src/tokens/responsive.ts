@@ -63,77 +63,77 @@ export const typography = {
 
   body: {
     sm: {
-      fontSize: 14, fontFamily: 'Rubik', fontWeight: 'Regular',
+      fontSize: 14, fontFamily: 'Geist', fontWeight: 'Regular',
       lineHeight: 16, letterSpacing: 0, textDecoration: 'none',
     },
     smLink: {
-      fontSize: 14, fontFamily: 'Rubik', fontWeight: 'Regular',
+      fontSize: 14, fontFamily: 'Geist', fontWeight: 'Regular',
       lineHeight: 16, letterSpacing: 0, textDecoration: 'underline',
     },
     smSemibold: {
-      fontSize: 14, fontFamily: 'Rubik', fontWeight: 'SemiBold',
+      fontSize: 14, fontFamily: 'Geist', fontWeight: 'SemiBold',
       lineHeight: 16, letterSpacing: 0, textDecoration: 'none',
     },
     md: {
-      fontSize: 16, fontFamily: 'Rubik', fontWeight: 'Regular',
+      fontSize: 16, fontFamily: 'Geist', fontWeight: 'Regular',
       lineHeight: 20, letterSpacing: 0, textDecoration: 'none',
     },
     mdLink: {
-      fontSize: 16, fontFamily: 'Rubik', fontWeight: 'Regular',
+      fontSize: 16, fontFamily: 'Geist', fontWeight: 'Regular',
       lineHeight: 20, letterSpacing: 0, textDecoration: 'underline',
     },
     mdSemibold: {
-      fontSize: 16, fontFamily: 'Rubik', fontWeight: 'SemiBold',
+      fontSize: 16, fontFamily: 'Geist', fontWeight: 'SemiBold',
       lineHeight: 20, letterSpacing: 0, textDecoration: 'none',
     },
     lg: {
-      fontSize: 20, fontFamily: 'Rubik', fontWeight: 'Regular',
+      fontSize: 20, fontFamily: 'Geist', fontWeight: 'Regular',
       lineHeight: 24, letterSpacing: 0, textDecoration: 'none',
     },
     lgLink: {
-      fontSize: 20, fontFamily: 'Rubik', fontWeight: 'Regular',
+      fontSize: 20, fontFamily: 'Geist', fontWeight: 'Regular',
       lineHeight: 24, letterSpacing: 0, textDecoration: 'underline',
     },
     lgSemibold: {
-      fontSize: 20, fontFamily: 'Rubik', fontWeight: 'SemiBold',
+      fontSize: 20, fontFamily: 'Geist', fontWeight: 'SemiBold',
       lineHeight: 24, letterSpacing: 0, textDecoration: 'none',
     },
   },
 
   heading: {
     h1: {
-      fontSize: 60, fontFamily: 'Rubik', fontWeight: 'SemiBold',
+      fontSize: 60, fontFamily: 'Geist', fontWeight: 'SemiBold',
       lineHeight: 72, letterSpacing: 0, textDecoration: 'none',
     },
     h2: {
-      fontSize: 48, fontFamily: 'Rubik', fontWeight: 'SemiBold',
+      fontSize: 48, fontFamily: 'Geist', fontWeight: 'SemiBold',
       lineHeight: 56, letterSpacing: 0, textDecoration: 'none',
     },
     h3: {
-      fontSize: 40, fontFamily: 'Rubik', fontWeight: 'SemiBold',
+      fontSize: 40, fontFamily: 'Geist', fontWeight: 'SemiBold',
       lineHeight: 48, letterSpacing: 0, textDecoration: 'none',
     },
     h4: {
-      fontSize: 32, fontFamily: 'Rubik', fontWeight: 'SemiBold',
+      fontSize: 32, fontFamily: 'Geist', fontWeight: 'SemiBold',
       lineHeight: 40, letterSpacing: 0, textDecoration: 'none',
     },
     h5: {
-      fontSize: 24, fontFamily: 'Rubik', fontWeight: 'SemiBold',
+      fontSize: 24, fontFamily: 'Geist', fontWeight: 'SemiBold',
       lineHeight: 28, letterSpacing: 0, textDecoration: 'none',
     },
     h6: {
-      fontSize: 20, fontFamily: 'Rubik', fontWeight: 'SemiBold',
+      fontSize: 20, fontFamily: 'Geist', fontWeight: 'SemiBold',
       lineHeight: 24, letterSpacing: 0, textDecoration: 'none',
     },
   },
 
   label: {
     primary: {
-      fontSize: 16, fontFamily: 'Rubik', fontWeight: 600, // semiBold
+      fontSize: 16, fontFamily: 'Geist', fontWeight: 600, // semiBold
       lineHeight: 20, letterSpacing: 0, textDecoration: 'none',
     },
     secondary: {
-      fontSize: 16, fontFamily: 'Rubik', fontWeight: 'Regular',
+      fontSize: 16, fontFamily: 'Geist', fontWeight: 'Regular',
       lineHeight: 20, letterSpacing: 0, textDecoration: 'none',
     },
   },

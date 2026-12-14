@@ -147,7 +147,7 @@ style={{
 // WRONG
 style={{
   fontSize: '16px',
-  fontFamily: 'Rubik, sans-serif',
+  fontFamily: 'Geist, sans-serif',
   fontWeight: 600,
   lineHeight: '20px',
 }}
@@ -160,7 +160,7 @@ style={{
 **Labels:** `typography.label.primary` | `typography.label.secondary`
 
 ### Font family
-Always use `'Rubik'` — never substitute with system fonts or other families.
+Always use `'Geist'` — never substitute with system fonts or other families.
 
 ## Responsive Typography
 For components that need to respond to viewport size, use `responsive` tokens.
