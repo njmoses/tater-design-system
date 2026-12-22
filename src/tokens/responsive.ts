@@ -24,9 +24,9 @@ export const responsive = {
       },
       copy: {
         bodySm: { fontSize: 14, lineHeight: 16, paragraphSpacing: 16 },
-        bodyMd: { fontSize: 16, lineHeight: 20, paragraphSpacing: 20 },
-        bodyLg: { fontSize: 20, lineHeight: 24, paragraphSpacing: 24 },
-        caption: { fontSize: 12, lineHeight: 16, paragraphSpacing: 16 },
+        bodyMd: { fontSize: 16, lineHeight: 28, paragraphSpacing: 28 },
+        bodyLg: { fontSize: 20, lineHeight: 32, paragraphSpacing: 32 },
+        caption: { fontSize: 12, lineHeight: 20, paragraphSpacing: 20 },
       },
     },
     mobile: {
@@ -40,9 +40,9 @@ export const responsive = {
       },
       copy: {
         bodySm: { fontSize: 14, lineHeight: 16, paragraphSpacing: 16 },
-        bodyMd: { fontSize: 16, lineHeight: 20, paragraphSpacing: 20 },
-        bodyLg: { fontSize: 20, lineHeight: 24, paragraphSpacing: 24 },
-        caption: { fontSize: 12, lineHeight: 16, paragraphSpacing: 16 },
+        bodyMd: { fontSize: 16, lineHeight: 28, paragraphSpacing: 28 },
+        bodyLg: { fontSize: 20, lineHeight: 32, paragraphSpacing: 32 },
+        caption: { fontSize: 12, lineHeight: 20, paragraphSpacing: 20 },
       },
     },
   },
@@ -76,27 +76,27 @@ export const typography = {
     },
     md: {
       fontSize: 16, fontFamily: 'Geist', fontWeight: 'Regular',
-      lineHeight: 20, letterSpacing: 0, textDecoration: 'none',
+      lineHeight: 28, letterSpacing: 0, textDecoration: 'none',
     },
     mdLink: {
       fontSize: 16, fontFamily: 'Geist', fontWeight: 'Regular',
-      lineHeight: 20, letterSpacing: 0, textDecoration: 'underline',
+      lineHeight: 28, letterSpacing: 0, textDecoration: 'underline',
     },
     mdSemibold: {
       fontSize: 16, fontFamily: 'Geist', fontWeight: 'SemiBold',
-      lineHeight: 20, letterSpacing: 0, textDecoration: 'none',
+      lineHeight: 28, letterSpacing: 0, textDecoration: 'none',
     },
     lg: {
       fontSize: 20, fontFamily: 'Geist', fontWeight: 'Regular',
-      lineHeight: 24, letterSpacing: 0, textDecoration: 'none',
+      lineHeight: 32, letterSpacing: 0, textDecoration: 'none',
     },
     lgLink: {
       fontSize: 20, fontFamily: 'Geist', fontWeight: 'Regular',
-      lineHeight: 24, letterSpacing: 0, textDecoration: 'underline',
+      lineHeight: 32, letterSpacing: 0, textDecoration: 'underline',
     },
     lgSemibold: {
       fontSize: 20, fontFamily: 'Geist', fontWeight: 'SemiBold',
-      lineHeight: 24, letterSpacing: 0, textDecoration: 'none',
+      lineHeight: 32, letterSpacing: 0, textDecoration: 'none',
     },
   },
 
@@ -130,11 +130,11 @@ export const typography = {
   label: {
     primary: {
       fontSize: 16, fontFamily: 'Geist', fontWeight: 600, // semiBold
-      lineHeight: 20, letterSpacing: 0, textDecoration: 'none',
+      lineHeight: 28, letterSpacing: 0, textDecoration: 'none',
     },
     secondary: {
       fontSize: 16, fontFamily: 'Geist', fontWeight: 'Regular',
-      lineHeight: 20, letterSpacing: 0, textDecoration: 'none',
+      lineHeight: 28, letterSpacing: 0, textDecoration: 'none',
     },
   },
 

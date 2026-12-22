@@ -3554,13 +3554,13 @@
               "name": "font/copy/body-md/paragrah spacing",
               "type": "number",
               "isAlias": false,
-              "value": 20
+              "value": 28
             },
             {
               "name": "font/copy/body-md/line height",
               "type": "number",
               "isAlias": false,
-              "value": 20
+              "value": 28
             },
             {
               "name": "font/copy/body-lg/text size",
@@ -3572,13 +3572,13 @@
               "name": "font/copy/body-lg/paragrah spacing",
               "type": "number",
               "isAlias": false,
-              "value": 24
+              "value": 32
             },
             {
               "name": "font/copy/body-lg/line height",
               "type": "number",
               "isAlias": false,
-              "value": 24
+              "value": 32
             },
             {
               "name": "font/copy/caption/text size",
@@ -3590,13 +3590,13 @@
               "name": "font/copy/caption/paragrah spacing",
               "type": "number",
               "isAlias": false,
-              "value": 16
+              "value": 20
             },
             {
               "name": "font/copy/caption/line height",
               "type": "number",
               "isAlias": false,
-              "value": 16
+              "value": 20
             },
             {
               "name": "spacing/screen/xl-md",
@@ -3781,13 +3781,13 @@
               "name": "font/copy/body-md/paragrah spacing",
               "type": "number",
               "isAlias": false,
-              "value": 20
+              "value": 28
             },
             {
               "name": "font/copy/body-md/line height",
               "type": "number",
               "isAlias": false,
-              "value": 20
+              "value": 28
             },
             {
               "name": "font/copy/body-lg/text size",
@@ -3799,13 +3799,13 @@
               "name": "font/copy/body-lg/paragrah spacing",
               "type": "number",
               "isAlias": false,
-              "value": 24
+              "value": 32
             },
             {
               "name": "font/copy/body-lg/line height",
               "type": "number",
               "isAlias": false,
-              "value": 24
+              "value": 32
             },
             {
               "name": "font/copy/caption/text size",
@@ -3817,13 +3817,13 @@
               "name": "font/copy/caption/paragrah spacing",
               "type": "number",
               "isAlias": false,
-              "value": 16
+              "value": 20
             },
             {
               "name": "font/copy/caption/line height",
               "type": "number",
               "isAlias": false,
-              "value": 16
+              "value": 20
             },
             {
               "name": "spacing/screen/xl-md",
@@ -3927,7 +3927,7 @@
                 "fontSize": 16,
                 "fontFamily": "Rubik",
                 "fontWeight": "Regular",
-                "lineHeight": 20,
+                "lineHeight": 28,
                 "lineHeightUnit": "PIXELS",
                 "letterSpacing": 0,
                 "letterSpacingUnit": "PERCENT",
@@ -3943,7 +3943,7 @@
                 "fontSize": 16,
                 "fontFamily": "Rubik",
                 "fontWeight": "Regular",
-                "lineHeight": 20,
+                "lineHeight": 28,
                 "lineHeightUnit": "PIXELS",
                 "letterSpacing": 0,
                 "letterSpacingUnit": "PERCENT",
@@ -3959,7 +3959,7 @@
                 "fontSize": 16,
                 "fontFamily": "Rubik",
                 "fontWeight": "SemiBold",
-                "lineHeight": 20,
+                "lineHeight": 28,
                 "lineHeightUnit": "PIXELS",
                 "letterSpacing": 0,
                 "letterSpacingUnit": "PERCENT",
@@ -3975,7 +3975,7 @@
                 "fontSize": 20,
                 "fontFamily": "Rubik",
                 "fontWeight": "Regular",
-                "lineHeight": 24,
+                "lineHeight": 32,
                 "lineHeightUnit": "PIXELS",
                 "letterSpacing": 0,
                 "letterSpacingUnit": "PERCENT",
@@ -3991,7 +3991,7 @@
                 "fontSize": 20,
                 "fontFamily": "Rubik",
                 "fontWeight": "Regular",
-                "lineHeight": 24,
+                "lineHeight": 32,
                 "lineHeightUnit": "PIXELS",
                 "letterSpacing": 0,
                 "letterSpacingUnit": "PERCENT",
@@ -4007,7 +4007,7 @@
                 "fontSize": 20,
                 "fontFamily": "Rubik",
                 "fontWeight": "SemiBold",
-                "lineHeight": 24,
+                "lineHeight": 32,
                 "lineHeightUnit": "PIXELS",
                 "letterSpacing": 0,
                 "letterSpacingUnit": "PERCENT",
@@ -4119,7 +4119,7 @@
                 "fontSize": 16,
                 "fontFamily": "Rubik",
                 "fontWeight": "SemiBold",
-                "lineHeight": 20,
+                "lineHeight": 28,
                 "lineHeightUnit": "PIXELS",
                 "letterSpacing": 0,
                 "letterSpacingUnit": "PERCENT",
@@ -4135,7 +4135,7 @@
                 "fontSize": 16,
                 "fontFamily": "Rubik",
                 "fontWeight": "Regular",
-                "lineHeight": 20,
+                "lineHeight": 28,
                 "lineHeightUnit": "PIXELS",
                 "letterSpacing": 0,
                 "letterSpacingUnit": "PERCENT",
