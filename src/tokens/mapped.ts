@@ -55,12 +55,14 @@ const light = {
       body:        alias.neutral[900],
       caption:     alias.neutral[800],
       placeholder: alias.neutral[700],
+      label:       alias.neutral[600],
     },
     onColor: {
       heading:     alias.foundations.white,
       body:        alias.foundations.white,
       caption:     alias.neutral[100],
       placeholder: alias.neutral[100],
+      label:       alias.neutral[400],
     },
     primary: {
       default:        alias.primary[500],
