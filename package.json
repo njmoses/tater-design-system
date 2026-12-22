@@ -1,34 +1,51 @@
 {
-  "name": "tater-design-library",
-  "private": true,
-  "version": "0.0.0",
+  "name": "tater-design-system",
+  "version": "0.1.0",
   "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "exports": {
     ".": {
-      "import": "./src/entry/public.ts",
-      "types": "./src/entry/public.ts"
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
     },
-    "./full": {
-      "import": "./src/index.ts",
-      "types": "./src/index.ts"
-    }
+    "./tokens": {
+      "types": "./dist/tokens.d.ts",
+      "import": "./dist/tokens.js",
+      "require": "./dist/tokens.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "rules",
+    "bin"
+  ],
+  "bin": {
+    "tater-sync-rules": "./bin/sync-rules.js"
   },
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsup",
+    "build:vite": "tsc -b && vite build",
+    "prepare": "npm run build",
     "lint": "eslint .",
     "preview": "vite preview",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
     "chromatic": "npx chromatic --project-token=chpt_b6fe2c62c95eb2a"
   },
+  "peerDependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
   "dependencies": {
     "@coolicons-dev/solid": "^0.4.10",
     "@vercel/analytics": "^2.0.1",
     "geist": "^1.10.0",
-    "react": "^19.2.0",
-    "react-coolicons": "^3.1.0",
-    "react-dom": "^19.2.0"
+    "react-coolicons": "^3.1.0"
   },
   "devDependencies": {
     "@chromatic-com/storybook": "^5.0.1",
@@ -51,7 +68,10 @@
     "eslint-plugin-storybook": "^10.2.10",
     "globals": "^16.5.0",
     "playwright": "^1.58.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
     "storybook": "^10.2.10",
+    "tsup": "^8.5.1",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.48.0",
     "vite": "^7.3.1",

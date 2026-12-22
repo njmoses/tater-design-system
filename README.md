@@ -1,3 +1,45 @@
+# Tater Design System
+
+## Install from GitHub
+
+```bash
+npm install "tater-design-system@github:njmoses/tater-design-system#v0.1.0"
+```
+
+The `prepare` script builds `dist/` automatically on install. React 19 is a peer dependency.
+
+## Import tokens
+
+```ts
+import { useTokens, tokens, typography } from 'tater-design-system';
+import { mapped } from 'tater-design-system/tokens';
+```
+
+Shared React components are exported from the package root as well:
+
+```ts
+import { Button, Input } from 'tater-design-system';
+```
+
+## Sync Cursor rules
+
+From a consuming project:
+
+```bash
+npx tater-sync-rules
+```
+
+This copies the package `rules/` files into that project's `.cursor/rules/`, overwriting existing copies, and prints which files changed.
+
+## Release
+
+1. Bump `version` in `package.json`.
+2. Commit the change.
+3. Tag the release: `git tag vX.Y.Z`
+4. Push the tag: `git push origin vX.Y.Z`
+
+Do not publish this package to npm.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
