@@ -27,7 +27,7 @@ type Story = StoryObj<CheckboxProps>;
 
 export const Default: Story = {
   args: {
-    state: "default",
+    state: "error",
     status: 'default',
     label: 'Check Label',
     theme: 'light',
