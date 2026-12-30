@@ -19,6 +19,9 @@ export type { PaginationProps, PaginationFormat } from '../components/Pagination
 export { Badge } from '../components/Badge';
 export type { BadgeProps } from '../components/Badge';
 
+export { Card } from '../components/Card';
+export type { CardProps, CardState } from '../components/Card';
+
 export { Tag } from '../components/Tag';
 export type { TagProps } from '../components/Tag';
 
