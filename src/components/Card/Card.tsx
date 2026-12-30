@@ -20,6 +20,8 @@ const SHADOW: Record<CardState, string> = {
   hover: '0px 2px 6px 0px rgba(0, 0, 0, 0.12)',
 };
 
+const HOVER_TRANSITION_MS = 200;
+
 export function Card({
   state = 'default',
   children,
@@ -28,7 +30,9 @@ export function Card({
 }: CardProps) {
   const t = useTokens(theme);
   const hoverExpand = t.layoutSpacing.xsm; // scale 200 → 8px
+  const hoverShift = t.layoutSpacing['2xsm']; // half of scale 200 → 4px
   const cardRef = useRef<HTMLDivElement>(null);
+  const wasExpanded = useRef(false);
   const [hovered, setHovered] = useState(false);
   const [baseSize, setBaseSize] = useState<{ width: number; height: number } | null>(null);
   const visualState: CardState = state === 'hover' || hovered ? 'hover' : 'default';
@@ -36,12 +40,20 @@ export function Card({
 
   useLayoutEffect(() => {
     const el = cardRef.current;
-    if (!el) return;
+    if (!el || expanded) {
+      wasExpanded.current = expanded;
+      return;
+    }
 
     const measure = () => {
-      const grow = el.dataset.expanded === 'true' ? hoverExpand : 0;
-      const width = el.offsetWidth - grow;
-      const height = el.offsetHeight - grow;
+      const previousWidth = el.style.width;
+      const previousHeight = el.style.height;
+      el.style.width = '';
+      el.style.height = '';
+      const width = el.offsetWidth;
+      const height = el.offsetHeight;
+      el.style.width = previousWidth;
+      el.style.height = previousHeight;
       setBaseSize((prev) =>
         prev && prev.width === width && prev.height === height
           ? prev
@@ -49,11 +61,29 @@ export function Card({
       );
     };
 
-    measure();
-    const observer = new ResizeObserver(measure);
-    observer.observe(el);
+    const startObserving = () => {
+      measure();
+      const observer = new ResizeObserver(measure);
+      observer.observe(el);
+      if (el.parentElement) observer.observe(el.parentElement);
+      return observer;
+    };
+
+    if (wasExpanded.current) {
+      wasExpanded.current = false;
+      let observer: ResizeObserver | undefined;
+      const timeout = window.setTimeout(() => {
+        observer = startObserving();
+      }, HOVER_TRANSITION_MS + 50);
+      return () => {
+        window.clearTimeout(timeout);
+        observer?.disconnect();
+      };
+    }
+
+    const observer = startObserving();
     return () => observer.disconnect();
-  }, [children, theme, hoverExpand]);
+  }, [children, theme, expanded]);
 
   return (
     <div
@@ -73,8 +103,14 @@ export function Card({
         boxShadow: SHADOW[visualState],
         overflow: 'hidden',
         boxSizing: 'border-box',
-        width: expanded ? `${baseSize.width + hoverExpand}px` : undefined,
-        height: expanded ? `${baseSize.height + hoverExpand}px` : undefined,
+        width: baseSize
+          ? `${baseSize.width + (expanded ? hoverExpand : 0)}px`
+          : undefined,
+        height: baseSize
+          ? `${baseSize.height + (expanded ? hoverExpand : 0)}px`
+          : undefined,
+        margin: expanded ? `-${hoverShift}px` : 0,
+        transition: `width ${HOVER_TRANSITION_MS}ms ease, height ${HOVER_TRANSITION_MS}ms ease, margin ${HOVER_TRANSITION_MS}ms ease, box-shadow ${HOVER_TRANSITION_MS}ms ease`,
       }}
     >
       {children}
