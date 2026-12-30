@@ -184,8 +184,8 @@ const dark = {
 
   surface: {
     primary: {
-      default:            alias.primary[500],
-      defaultHover:       alias.primary[400],
+      default:            alias.primary[150],
+      defaultHover:       alias.primary[200],
       defaultSubtle:      alias.primary[950],
       defaultSubtleHover: alias.primary[900],
     },
@@ -225,6 +225,7 @@ const dark = {
       body:        alias.neutral[100],
       caption:     alias.neutral[200],
       placeholder: alias.neutral[300],
+      label:       alias.neutral[400],
     },
     onColor: {
       heading:     alias.foundations.white,
@@ -233,38 +234,38 @@ const dark = {
       placeholder: alias.neutral[950],
     },
     primary: {
-      default:      alias.primary[500],
-      defaultHover: alias.primary[400],
+      default:      alias.primary[150],
+      defaultHover: alias.primary[200],
       onColor:      alias.foundations.black,
       onColorHover: alias.foundations.black,
     },
     success: {
-      default:      alias.success[500],
-      defaultHover: alias.success[400],
+      default:      alias.success[400],
+      defaultHover: alias.success[500],
       onColor:      alias.foundations.black,
       onColorHover: alias.foundations.black,
     },
     information: {
-      default:      alias.information[500],
-      defaultHover: alias.information[400],
+      default:      alias.information[400],
+      defaultHover: alias.information[500],
       onColor:      alias.foundations.black,
       onColorHover: alias.foundations.black,
     },
     warning: {
-      default:      alias.warning[500],
-      defaultHover: alias.warning[400],
+      default:      alias.warning[400],
+      defaultHover: alias.warning[500],
       onColor:      alias.foundations.black,
       onColorHover: alias.foundations.black,
     },
     error: {
-      default:      alias.error[500],
-      defaultHover: alias.error[400],
+      default:      alias.error[400],
+      defaultHover: alias.error[500],
       onColor:      alias.foundations.black,
       onColorHover: alias.foundations.black,
     },
     disabled: {
-      default: alias.neutral[500],
-      onColor: alias.neutral[600],
+      default: alias.neutral[600],
+      onColor: alias.neutral[700],
     },
   },
 
@@ -275,38 +276,38 @@ const dark = {
       subtle:   alias.neutral[200],
     },
     primary: {
-      default:      alias.primary[500],
-      defaultHover: alias.primary[400],
+      default:      alias.primary[150],
+      defaultHover: alias.primary[200],
       onColor:      alias.foundations.black,
       onColorHover: alias.foundations.black,
     },
     success: {
-      default:      alias.success[500],
-      defaultHover: alias.success[400],
+      default:      alias.success[400],
+      defaultHover: alias.success[500],
       onColor:      alias.foundations.black,
       onColorHover: alias.foundations.black,
     },
     information: {
-      default:      alias.information[500],
-      defaultHover: alias.information[400],
+      default:      alias.information[400],
+      defaultHover: alias.information[500],
       onColor:      alias.foundations.black,
       onColorHover: alias.foundations.black,
     },
     warning: {
-      default:      alias.warning[500],
-      defaultHover: alias.warning[400],
+      default:      alias.warning[400],
+      defaultHover: alias.warning[500],
       onColor:      alias.foundations.black,
       onColorHover: alias.foundations.black,
     },
     error: {
-      default:      alias.error[500],
-      defaultHover: alias.error[400],
+      default:      alias.error[400],
+      defaultHover: alias.error[500],
       onColor:      alias.foundations.black,
       onColorHover: alias.foundations.black,
     },
     disabled: {
-      default: alias.neutral[500],
-      onColor: alias.neutral[600],
+      default: alias.neutral[600],
+      onColor: alias.neutral[700],
     },
   },
 
@@ -315,32 +316,32 @@ const dark = {
     onColor: alias.foundations.black,
     default: { default: alias.neutral[700] },
     primary: {
-      default:      alias.primary[500],
-      defaultHover: alias.primary[400],
-      focus:        alias.primary[500],
+      default:      alias.primary[150],
+      defaultHover: alias.primary[200],
+      focus:        alias.primary[150],
     },
     success: {
-      default:      alias.success[500],
-      defaultHover: alias.success[400],
-      focus:        alias.success[500],
+      default:      alias.success[400],
+      defaultHover: alias.success[500],
+      focus:        alias.success[400],
     },
     information: {
-      default:      alias.information[500],
-      defaultHover: alias.information[400],
-      focus:        alias.information[500],
+      default:      alias.information[400],
+      defaultHover: alias.information[500],
+      focus:        alias.information[400],
     },
     warning: {
-      default:      alias.warning[500],
-      defaultHover: alias.warning[400],
-      focus:        alias.warning[500],
+      default:      alias.warning[400],
+      defaultHover: alias.warning[500],
+      focus:        alias.warning[400],
     },
     error: {
-      default:      alias.error[500],
-      defaultHover: alias.error[400],
-      focus:        alias.error[500],
+      default:      alias.error[400],
+      defaultHover: alias.error[500],
+      focus:        alias.error[400],
     },
     disabled: {
-      default:      alias.neutral[800],
+      default:      alias.neutral[600],
       defaultHover: alias.neutral[700],
     },
   },
@@ -373,6 +374,10 @@ const structure = {
     lg:   alias.scale[800],   // 32px
     xlg:  alias.scale[1000],  // 40px
     '2xlg': alias.scale[1100],// 48px
+    '3xlg': alias.scale[1200],// 64px
+    '4xlg': alias.scale[1300],// 80px
+    '5xlg': alias.scale[1400],// 96px
+    '6xlg': alias.scale[1500],// 112px
   },
 } as const;
 

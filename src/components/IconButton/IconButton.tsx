@@ -55,7 +55,7 @@ function getIconButtonStyles(
 
   if (type === 'secondary') {
     return {
-      backgroundColor: state === 'default' ? 'transparent' : t.surface.primary.defaultSubtle,
+      backgroundColor: state === 'hover' ? t.surface.primary.defaultSubtle : 'transparent',
       border: `${t.borderWidth.sm}px solid ${t.border.primary.default}`,
       iconColor: t.icon.primary.default,
     };
