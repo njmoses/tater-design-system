@@ -98,3 +98,17 @@ export const Interactive: Story = {
     children: <SampleContent />,
   },
 };
+
+export const LargeContent: Story = {
+  args: {
+    state: 'default',
+    theme: 'light',
+    children: (
+      <div>
+        <SampleContent />
+        <SampleContent />
+        <SampleContent />
+      </div>
+    ),
+  },
+};
